@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JoyCreator — Корпоративные развлечения нового уровня</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #FF6B6B 0%, #FFD93D 25%, #6BCF7F 50%, #4D96FF 75%, #B967FF 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .btn-primary {
+            background: linear-gradient(135deg, #FF6B6B, #FFD93D, #6BCF7F);
+            background-size: 200% 200%;
+            animation: gradient 3s ease infinite;
+        }
+        .btn-secondary {
+            background: linear-gradient(135deg, #4D96FF, #B967FF);
+            background-size: 200% 200%;
+            animation: gradient 3s ease infinite;
+        }
+        @keyframes gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+    </style>
+</head>
+<body class="bg-white">
+
+    <nav class="fixed w-full bg-white/95 backdrop-blur-md shadow-md z-50">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="text-3xl font-bold gradient-text">JoyCreator</div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#services" class="text-gray-700 hover:text-purple-600 font-medium transition">Услуги</a>
+                    <a href="#advantages" class="text-gray-700 hover:text-purple-600 font-medium transition">О нас</a>
+                    <a href="#reviews" class="text-gray-700 hover:text-purple-600 font-medium transition">Отзывы</a>
+                    <a href="#contacts" class="btn-primary text-white px-6 py-2 rounded-full font-semibold hover:scale-105 transition">Связаться</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section style="background-image:url('https://images.unsplash.com/photo-1511578314322-379afb476865?w=1600');background-size:cover;background-position:center;background-attachment:fixed;" data-aos="fade-up">
+        <div style="background:rgba(0,0,0,0.45);min-height:100vh;display:flex;align-items:center;">
+            <div class="container mx-auto px-6 text-center">
+                <h1 class="text-5xl md:text-7xl font-extrabold text-white mb-6 leading-tight">
+                    Ваша команда <span class="gradient-text" style="-webkit-text-fill-color: #FFD93D;">офигеет</span><br>от радости
+                </h1>
+                <p class="text-xl md:text-2xl text-gray-100 mb-12 max-w-3xl mx-auto font-medium">
+                    Создаём незабываемые корпоративные события, которые заряжают энергией, сплачивают коллектив и дарят море позитива
+                </p>
+                <div class="flex flex-col sm:flex-row gap-6 justify-center">
+                    <a href="#services" class="btn-primary text-white px-10 py-4 rounded-full text-lg font-bold hover:scale-105 transition shadow-2xl">
+                        Выбрать формат
+                    </a>
+                    <a href="#contacts" class="btn-secondary text-white px-10 py-4 rounded-full text-lg font-bold hover:scale-105 transition shadow-2xl">
+                        Получить консультацию
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" style="background-image:url('https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=1600');background-size:cover;background-position:center;background-attachment:fixed;" data-aos="fade-up">
+        <div style="background:rgba(255,255,255,0.92);padding:96px 0;">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-5xl font-extrabold gradient-text mb-4">Наши услуги</h2>
+                    <p class="text-xl text-gray-700 max-w-2xl mx-auto">Эксклюзивные форматы корпоративных развлечений для команд, которые ценят креатив</p>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-white rounded-3xl p-8 shadow-xl card-hover" data-aos="fade-up" data-aos-delay="100">
+                        <div class="w-16 h-16 bg-gradient-to-br from-pink-500 to-orange-400 rounded-2xl flex items-center justify-center mb-6">
+                            <i data-lucide="zap" class="text-white w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4">Квест-приключения</h3>
+                        <p class="text-gray-600 leading-relaxed">Иммерсивные командные квесты с актёрами, спецэффектами и неожиданными поворотами сюжета. Сплотят даже самую разрозненную команду.</p>
+                    </div>
+                    <div class="bg-white rounded-3xl p-8 shadow-xl card-hover" data-aos="fade-up" data-aos-delay="200">
+                        <div class="w-16 h-16 bg-gradient-to-br from-purple-500 to-blue-500 rounded-2xl flex items-center justify-center mb-6">
+                            <i data-lucide="award" class="text-white w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4">Шоу-программы</h3>
+                        <p class="text-gray-600 leading-relaxed">Яркие музыкальные и театральные шоу с участием звёзд, комедийные импровизации и интерактивные перформансы, которые запомнятся надолго.</p>
+                    </div>
+                    <div class="bg-white rounded-3xl p-8 shadow-xl card-hover" data-aos="fade-up" data-aos-delay="300">
+                        <div class="w-16 h-16 bg-gradient-to-br from-green-500 to-teal-500 rounded-2xl flex items-center justify-center mb-6">
+                            <i data-lucide="trending-up" class="text-white w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4">Тимбилдинг VIP</h3>
+                        <p class="text-gray-600 leading-relaxed">Эксклюзивные форматы: от гонок на суперкарах до кулинарных баттлов с шеф-поварами. Статусно, драйвово, результативно.</p>
+                    </div>
+                    <div class="bg-white rounded-3xl p-8 shadow-xl card-hover" data-aos="fade-up" data-aos-delay="100">
+                        <div class="w-16 h-16 bg-gradient-to-br from-yellow-500 to-orange-500 rounded-2xl flex items-center justify-center mb-6">
+                            <i data-lucide="camera" class="text-white w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4">Креативные воркшопы</h3>
+                        <p class="text-gray-600 leading-relaxed">Арт-терапия, граффити, создание клипов — творческие активности, которые раскрывают потенциал и снимают стресс.</p>
+                    </div>
+                    <div class="bg-white rounded-3xl p-8 shadow-xl card-hover" data-aos="fade-up" data-aos-delay="200">
+                        <div class="w-16 h-16 bg-gradient-to-br from-red-500 to-pink-500 rounded-2xl flex items-center justify-center mb-6">
+                            <i data-lucide="heart" class="text-white w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4">Праздничные ивенты</h3>
+                        <p class="text-gray-600 leading-relaxed">Корпоративы на Новый год, дни рождения компании, празднование успехов — с размахом, креативом и wow-эффектом.</p>
+                    </div>
+                    <div class="bg-white rounded-3xl p-8 shadow-xl card-hover" data-aos="fade-up" data-aos-delay="300">
+                        <div class="w-16 h-16 bg-gradient-to-br from-indigo-500 to-purple-600 rounded-2xl flex items-center justify-center mb-6">
+                            <i data-lucide="briefcase" class="text-white w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4">Выездные программы</h3>
+                        <p class="text-gray-600 leading-relaxed">Организация мероприятий в загородных клубах, на природе, на яхтах — полный спектр услуг под ключ.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="advantages" style="background-image:url('https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=1600');background-size:cover;background-position:center;background-attachment:fixed;" data-aos="fade-up">
+        <div style="background:rgba(0,0,0,0.5);padding:96px 0;">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-5xl font-extrabold text-white mb-4">Почему мы?</h2>
+                    <p class="text-xl text-gray-100 max-w-2xl mx-auto">Создаём события, которые меняют атмосферу в команде</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-10">
+                    <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+                        <div class="w-20 h-20 bg-gradient-to-br from-yellow-400 to-orange-500 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i data-lucide="crown" class="text-white w-10 h-10"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-4">Премиум-уровень</h3>
+                        <p class="text-gray-200 leading-relaxed">Работаем только с проверенными артистами, площадками и подрядчиками. Никаких компромиссов в качестве.</p>
+                    </div>
+                    <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+                        <div class="w-20 h-20 bg-gradient-to-br from-pink-500 to-purple-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i data-lucide="zap" class="text-white w-10 h-10"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-4">100% креатив</h3>
+                        <p class="text-gray-200 leading-relaxed">Каждое мероприятие — уникальное. Разрабатываем концепции под ваши цели, ценности и корпоративную культуру.</p>
+                    </div>
+                    <div class="text-center" data-aos="fade-up" data-aos-delay="300">
+                        <div class="w-20 h-20 bg-gradient-to-br from-green-400 to-teal-500 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i data-lucide="shield" class="text-white w-10 h-10"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-4">Гарантия wow-эффекта</h3>
+                        <p class="text-gray-200 leading-relaxed">Берём на себя всю организацию: от идеи до реализации. Вы просто наслаждаетесь результатом вместе с командой.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews" style="background-image:url('https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=1600');background-size:cover;background-position:center;background-attachment:fixed;" data-aos="fade-up">
+        <div style="background:rgba(255,255,255,0.94);padding:96px 0;">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-5xl font-extrabold gradient-text mb-4">Отзывы клиентов</h2>
+                    <p class="text-xl text-gray-700 max-w-2xl mx-auto">Нас рекомендуют крупнейшие компании</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-white rounded-3xl p-8 shadow-xl card-hover" data-aos="fade-up" data-aos-delay="100">
+                        <div class="flex items-center mb-6">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200" alt="Михаил Соколов" class="w-16 h-16 rounded-full object-cover mr-4">
+                            <div>
+                                <div class="font-bold text-lg text-gray-900">Михаил Соколов</div>
+                                <div class="text-sm text-gray-600">CEO, TechVision</div>
+                            </div>
+                        </div>
+                        <div class="flex mb-4">
+                            <i data-lucide="star" class="text-yellow-400 w-5 h-5 fill-current"></i>
+                            <i data-lucide="star" class="text-yellow-400 w-5 h-5 fill-current"></i>
+                            <i data-lucide="star" class="text-yellow-400 w-5 h-5 fill-current"></i>
+                            <i data-lucide="star" class="text-yellow-400 w-5 h-5 fill-current"></i>
+                            <i data-lucide="star" class="text-yellow-400 w-5 h-5 fill-current"></i>
+                        </div>
+                        <p class="text-gray-700 leading-relaxed">JoyCreator организовали нам юбилей компании на высшем уровне. Квест с элементами нашей истории, живая музыка, фейерверк — команда до сих пор под впечатлением. Профессионализм на каждом этапе!</p>
+                    </div>
+                    <div class="bg-white rounded-3xl p-8 shadow-xl card-hover" data-aos="fade-up" data-aos-delay="200">
+                        <div class="flex items-center mb-6">
+                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=200" alt="Елена Краснова" class="w-16 h-16 rounded-full object-cover mr-4">
+                            <div>
+                                <div class="font-bold text-lg text-gray-900">Елена Краснова</div>
+                                <div class="text-sm text-gray-600">HR-директор, FinanceGroup</div>
+                            </div>
+                        </div>
+                        <div class="flex mb-4">
+                            <i data-lucide="star" class="text-yellow-400 w-5 h-5 fill-current"></i>
+                            <i data-lucide="star" class="text-yellow-400 w-5 h-5 fill-current"></i>
+                            <i data-lucide="star" class="text-yellow-400 w-5 h-5 fill-current"></i>
+                            <i data-lucide="star" class="text-yellow-400 w-5 h-5 fill-current"></i>
+                            <i data-lucide="star" class="text-yellow-400 w-5 h-5 fill-current"></i>
+                        </div>
+                        <p class="text-gray-700 leading-relaxed">Заказывали тимбилдинг для топ-менеджмента — получили невероятный опыт! Гонки на картах, кулинарный баттл, вечерняя программа с комедиантами. Результат: сплочённая команда и море энергии для новых свершений.</p>
+                    </div>
+                    <div class="bg-white rounded-3xl p-8 shadow-xl card-hover" data-aos="fade-up" data-aos-delay="300">
+                        <div class="flex items-center mb-6">
+                            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=200" alt="Дмитрий Волков" class="w-16 h-16 rounded-full object-cover mr-4">
+                            <div>
+                                <div class="font-bold text-lg text-gray-900">Дмитрий Волков</div>
+                                <div class="text-sm text-gray-600">Управляющий партнёр, LegalPro</div>
+                            </div>
+                        </div>
+                        <div class="flex mb-4">
+                            <i data-lucide="star" class="text-yellow-400 w-5 h-5 fill-current"></i>
+                            <i data-lucide="star" class="text-yellow-400 w-5 h-5 fill-current"></i>
+                            <i data-lucide="star" class="text-yellow-400 w-5 h-5 fill-current"></i>
+                            <i data-lucide="star" class="text-yellow-400 w-5 h-5 fill-current"></i>
+                            <i data-lucide="star" class="text-yellow-400 w-5 h-5 fill-current"></i>
+                        </div>
+                        <p class="text-gray-700 leading-relaxed">Скептически относился к корпоративам, но ребята из JoyCreator меня переубедили. Организовали выездное мероприятие с элементами стратегической сессии — и весело, и полезно. Теперь это наша традиция!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacts" style="background-image:url('https://images.unsplash.com/photo-1519167758481-83f29da8ae39?w=1600');background-size:cover;background-position:center;background-attachment:fixed;" data-aos="fade-up">
+        <div style="background:rgba(0,0,0,0.6);padding:96px 0;">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-5xl font-extrabold text-white mb-4">Свяжитесь с нами</h2>
+                    <p class="text-xl text-gray-100 max-w-2xl mx-auto">Обсудим ваше мероприятие и предложим идеальный формат</p>
+                </div>
+                <div class="grid md:grid-cols-2 gap-12 max-w-5xl mx-auto">
+                    <div>
+                        <div class="bg-white/10 backdrop-blur-md rounded-3xl p-8 mb-8">
+                            <div class="flex items-center mb-6">
+                                <div class="w-14 h-14 bg-gradient-to-br from-pink-500 to-purple-600 rounded-full flex items-center justify-center mr-4">
+                                    <i data-lucide="phone" class="text-white w-6 h-6"></i>
+                                </div>
+                                <div>
+                                    <div class="text-sm text-gray-300 mb-1">Позвоните нам</div>
+                                    <a href="tel:777888" class="text-2xl font-bold text-white hover:text-yellow-300 transition">777-888</a>
+                                </div>
+                            </div>
+                            <div class="flex items-center mb-6">
+                                <div class="w-14 h-14 bg-gradient-to-br from-blue-500 to-teal-500 rounded-full flex items-center justify-center mr-4">
+                                    <i data-lucide="mail" class="text-white w-6 h-6"></i>
+                                </div>
+                                <div>
+                                    <div class="text-sm text-gray-300 mb-1">Напишите нам</div>
+                                    <a href="mailto:hello@joycreator.ru" class="text-xl font-bold text-white hover:text-yellow-300 transition">hello@joycreator.ru</a>
+                                </div>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-14 h-14 bg-gradient-to-br from-orange-500 to-red-500 rounded-full flex items-center justify-center mr-4">
+                                    <i data-lucide="map-pin" class="text-white w-6 h-6"></i>
+                                </div>
+                                <div>
+                                    <div class="text-sm text-gray-300 mb-1">Офис</div>
+                                    <div class="text-xl font-bold text-white">Москва, Центр</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="text-white text-center">
+                            <p class="text-lg mb-4 font-semibold">Мы в социальных сетях</p>
+                            <div class="flex justify-center gap-4">
+                                <a href="#" class="w-12 h-12 bg-white/20 hover:bg-gradient-to-br hover:from-pink-500 hover:to-purple-600 rounded-full flex items-center justify-center transition">
+                                    <i data-lucide="instagram" class="w-6 h-6"></i>
+                                </a>
+                                <a href="#" class="w-12 h-12 bg-white/20 hover:bg-gradient-to-br hover:from-blue-500 hover:to-teal-500 rounded-full flex items-center justify-center transition">
+                                    <i data-lucide="facebook" class="w-6 h-6"></i>
+                                </a>
+                                <a href="#" class="w-12 h-12 bg-white/20 hover:bg-gradient-to-br hover:from-green-500 hover:to-blue-500 rounded-full flex items-center justify-center transition">
+                                    <i data-lucide="send" class="w-6 h-6"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <form class="bg-white/10 backdrop-blur-md rounded-3xl p-8">
+                            <div class="mb-6">
+                                <label class="block text-white font-semibold mb-2">Ваше имя</label>
+                                <input type="text" class="w-full px-4 py-3 rounded-xl bg-white/20 text-white placeholder-gray-300 border border-white/30 focus:outline-none focus:border-yellow-400" placeholder="Иван Иванов">
+                            </div>
+                            <div class="mb-6">
+                                <label class="block text-white font-semibold mb-2">Телефон</label>
+                                <input type="tel" class="w-full px-4 py-3 rounded-xl bg-white/20 text-white placeholder-gray-300 border border-white/30 focus:outline-none focus:border-yellow-400" placeholder="+7 (999) 123-45-67">
+                            </div>
+                            <div class="mb-6">
+                                <label class="block text-white font-semibold mb-2">Email</label>
+                                <input type="email" class="w-full px-4 py-3 rounded-xl bg-white/20 text-white placeholder-gray-300 border border-white/30 focus:outline-none focus:border-yellow-400" placeholder="your@email.com">
+                            </div>
+                            <div class="mb-6">
+                                <label class="block text-white font-semibold mb-2">Сообщение</label>
+                                <textarea rows="4" class="w-full px-4 py-3 rounded-xl bg-white/20 text-white placeholder-gray-300 border border-white/30 focus:outline-none focus:border-yellow-400" placeholder="Расскажите о вашем мероприятии..."></textarea>
+                            </div>
+                            <button type="submit" class="w-full btn-primary text-white py-4 rounded-xl font-bold text-lg hover:scale-105 transition shadow-2xl">
+                                Отправить заявку
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="text-3xl font-bold gradient-text mb-6 md:mb-0">JoyCreator</div>
+                <div class="flex flex-wrap gap-8 mb-6 md:mb-0">
+                    <a href="#services" class="hover:text-yellow-400 transition">Услуги</a>
+                    <a href="#advantages" class="hover:text-yellow-400 transition">О нас</a>
+                    <a href="#reviews" class="hover:text-yellow-400 transition">Отзывы</a>
+                    <a href="#contacts" class="hover:text-yellow-400 transition">Контакты</a>
+                </div>
+                <div class="text-gray-400">
+                    © 2024 JoyCreator. Все права защищены.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script>
+        AOS.init({ 
+            duration: 900, 
+            once: true, 
+            easing: 'ease-out-cubic' 
+        }); 
+        lucide.createIcons();
+    </script>
+
+
+<div id="lang-sw" style="position:fixed;top:80px;right:20px;z-index:9999;display:flex;gap:4px;background:rgba(0,0,0,0.55);padding:6px 8px;border-radius:8px;"><button onclick="setLang('ru')" id="btn-ru" style="padding:4px 10px;border-radius:4px;border:none;background:#fff;color:#000;cursor:pointer;font-weight:700;font-size:12px;">RU</button><button onclick="setLang('kz')" id="btn-kz" style="padding:4px 10px;border-radius:4px;border:none;background:transparent;color:#fff;cursor:pointer;font-weight:700;font-size:12px;">KZ</button></div>
+<script>
+const _KZ={"Премиум-уровень": "Премиум-деңгей", "Обсудим ваше мероприятие и предложим идеальный формат": "Сіздің іс-шарасын талқылаймыз және ең сәтті форматты ұсынамыз", "Михаил Соколов": "Михаил Соколов", "Услуги": "Қызметтер", "Телефон": "Телефон", "Корпоративы на Новый год, дни рождения компании, празднование успехов — с размахом, креативом и wow-эффектом.": "Жаңа жылдағы корпоративтік ойындар, компанияның туған күндері, табыстарын құттықтау — ірі ауқымда, креативтіліктің арқасында және wow-эффектісімен.", "Отзывы клиентов": "Клиенттердің пікірлері", "Яркие музыкальные и театральные шоу с участием звёзд, комедийные импровизации и интерактивные перформансы, которые запомнятся надолго.": "Жұлдыздардың қатысуымен жарқын музыкалық және театрлық шоулар, комедиялық импровизациялар және ұзақ уақыт ұмытылмайтын интерактивті перформанстар.", "JoyCreator": "JoyCreator", "Отзывы": "Пікірлер", "Гарантия wow-эффекта": "Wow-эффектінің кепілдігі", "Работаем только с проверенными артистами, площадками и подрядчиками. Никаких компромиссов в качестве.": "Тек тексерілген өнерпаздармен, алаңдармен және подрядчылармен ғана жұмыс істейміз. Сапада ешқандай келісімдер жоқ.", "Свяжитесь с нами": "Бізге хабарласыңыз", "Каждое мероприятие — уникальное. Разрабатываем концепции под ваши цели, ценности и корпоративную культуру.": "Әрбір іс-шара ерекше. Сіздің мақсаттарыңыз, құндылықтарыңыз және корпоративтік мәдениетіңізге сәйкес концепциялар жасаймыз.", "Эксклюзивные форматы: от гонок на суперкарах до кулинарных баттлов с шеф-поварами. Статусно, драйвово, результативно.": "Эксклюзивті форматтар: суперкарда жарыстардан басталып шеф-ашпочылармен кулинарлық сайыстарына дейін. Статусты, драйвты, нәтижелі.", "JoyCreator — Корпоративные развлечения нового уровня": "JoyCreator — Корпоративтік ойындардың жаңа деңгейі", "Email": "Электрондық пошта", "Креативные воркшопы": "Креативтік воркшоптар", "100% креатив": "100% креатив", "Мы в социальных сетях": "Біз әлеуметтік желілерде", "Арт-терапия, граффити, создание клипов — творческие активности, которые раскрывают потенциал и снимают стресс.": "Өнер-терапия, граффити, клип жасау — потенциалды ашып, стрессті төмендететін шығармашылық іс-әрекеттер.", "CEO, TechVision": "CEO, TechVision", "Контакты": "Контактілер", "Дмитрий Волков": "Дмитрий Волков", "офигеет": "өте таңғалды", "Праздничные ивенты": "Мерекелік іс-шаралар", "Квест-приключения": "Қquest- aventyuralar", "Напишите нам": "Бізге жазыңыз", "Ваше имя": "Сіздің аты-жөніңіз", "Наши услуги": "Біздің қызметтер", "Иммерсивные командные квесты с актёрами, спецэффектами и неожиданными поворотами сюжета. Сплотят даже самую разрозненную команду.": "Актёрлармен, арнайы эффектілермен және сюжеттің күтпеген түрленіствтерімен іммерсивтік топтық квесттер. Ең ыса жарамас команданы да біріктіреді.", "Управляющий партнёр, LegalPro": "Басқарушы серіктес, LegalPro", "Создаём события, которые меняют атмосферу в команде": "Командадағы атмосфераны өзгертетін іс-шаралар құраймыз", "Позвоните нам": "Бізге қоңырау шалыңыз", "Связаться": "Қосылу", "Организация мероприятий в загородных клубах, на природе, на яхтах — полный спектр услуг под ключ.": "Сыртқы клубтарда, табиғатта, яхталарда іс-шараларды ұйымдастыру — бірінші күндіктен толық қызметтер спектрі.", "Офис": "Офис", "Сообщение": "Хабарлама", "Москва, Центр": "Мәскеу, Орталық", "HR-директор, FinanceGroup": "HR-директор, FinanceGroup", "О нас": "Біз туралы", "Почему мы?": "Неге біз?", "Шоу-программы": "Шоу-бағдарламалар", "Эксклюзивные форматы корпоративных развлечений для команд, которые ценят креатив": "Креативтіліктің құнын білетін команда үшін корпоративтік ойындардың эксклюзивті форматтары", "Нас рекомендуют крупнейшие компании": "Өзімізді ірі компаниялар ұсынады", "Берём на себя всю организацию: от идеи до реализации. Вы просто наслаждаетесь результатом вместе с командой.": "Барлық ұйымдастыруды өзімізге аламыз: идеядан іске асырылуына дейін. Сіз командамен бірге нәтижеге қатынасып отырасыз.", "Выездные программы": "Шығу бағдарламалары", "hello@joycreator.ru": "hello@joycreator.ru", "Елена Краснова": "Елена Краснова", "Тимбилдинг VIP": "Тимбилдинг VIP"};
+function setLang(l){
+  if(l==="kz"){
+    document.querySelectorAll("*").forEach(el=>{
+      if(!el.children.length&&el.textContent.trim()){
+        const ru=el.textContent.trim();
+        if(_KZ[ru]){el.dataset.ru=ru;el.textContent=_KZ[ru];}
+      }
+    });
+  } else {
+    document.querySelectorAll("[data-ru]").forEach(el=>{
+      el.textContent=el.dataset.ru;
+    });
+  }
+  document.getElementById("btn-ru").style.cssText=
+    l==="ru"?"padding:4px 10px;border-radius:4px;border:none;background:#fff;color:#000;cursor:pointer;font-weight:700;font-size:12px;"
+           :"padding:4px 10px;border-radius:4px;border:none;background:transparent;color:#fff;cursor:pointer;font-weight:700;font-size:12px;";
+  document.getElementById("btn-kz").style.cssText=
+    l==="kz"?"padding:4px 10px;border-radius:4px;border:none;background:#fff;color:#000;cursor:pointer;font-weight:700;font-size:12px;"
+           :"padding:4px 10px;border-radius:4px;border:none;background:transparent;color:#fff;cursor:pointer;font-weight:700;font-size:12px;";
+  localStorage.setItem("site_lang",l);
+}
+window.addEventListener("load",()=>{
+  const s=localStorage.getItem("site_lang");
+  if(s)setLang(s);
+});
+</script>
+</body>
+</html>
